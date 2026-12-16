@@ -20,4 +20,8 @@ bracket was judged pairwise in `CANDIDATES.md`; this was the strongest.
 
 Run: `python3 -P -s main.py` — writes the recipe to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`), UTF-8, LF.
-Standard library only, deterministic output.
+Standard library only, deterministic output. Verified fresh-dir,
+populated-dir (stale `entry.txt` overwritten, other files preserved, the
+output directory itself never removed) and as uid 65534 — byte-identical
+`entry.txt` every run: 598 characters including the final LF, 600 bytes,
+sha256 `b69dc56b71168083c19ca76f09395ed9454604ffc01c82c57cba0f8bdd8edbd3`.
